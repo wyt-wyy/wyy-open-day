@@ -25,7 +25,7 @@ window.OPEN_DAY_DATA = {
       title: "語文政策",
       badge: "最新",
       summary:
-        "初中每級四班，當中三班以英語為主要教學語言，銜接高中課程；中、英、數推行小班教學，並設 NET 增潤課與校本網上英語平台。",
+        "初中每級四班，當中三班英文班及一班中文班。",
       junior: {
         title: "初中（中一至中三）",
         points: [
@@ -47,7 +47,7 @@ window.OPEN_DAY_DATA = {
         "LAC Logbook／課堂短劇與高中跨科閱讀，把英語融入各科",
         "英語話劇、朗誦、演講及辯論隊，增加全英語展演機會",
         "中五 Job Hunting Experience：英文求職信與模擬面試",
-        "海外交流（英、紐、澳、新加坡等）；晨會英語大使短講與節日英語活動",
+        "海外交流（英、紐、澳、新加坡等）；早會英語大使短講與節日英語活動",
       ],
     },
     dse: {
@@ -56,8 +56,8 @@ window.OPEN_DAY_DATA = {
         { value: "97%", label: "近年文憑試合格率高達" },
         { value: "近 90%", label: "考獲大學及大專院校入學成績要求" },
         { value: "60%", label: "當中獲聯招錄取入讀大學" },
-        { value: "17科組", label: "第 2 級或以上百分比率高於全港" },
-        { value: "10 科組", label: "第 3 級或以上百分比率高於全港" },
+        { value: "17", suffix: "科組", label: "第 2 級或以上百分比率高於全港" },
+        { value: "10", suffix: "科組", label: "第 3 級或以上百分比率高於全港" },
       ],
       note: "",
       pathwaysTitle: "優秀畢業生升學例子（節錄）",
@@ -156,14 +156,14 @@ window.OPEN_DAY_DATA = {
       id: "gf",
       label: "地下 G/F",
       places: [
-        { name: "大堂／正門", hint: "入口迎賓" },
+        { name: "大堂", hint: "入口" },
         { name: "操場攤位區", hint: "多個學科／組別攤位" },
         { name: "雨天操場", hint: "休息／資訊區" },
         { name: "英語閣 English Corner", hint: "英文科活動" },
-        { name: "STEAM 活動體驗", hint: "飛行模擬、VR" },
-        { name: "設計與科技／創客空間", hint: "Tech Space" },
+        { name: "STEAM 活動體驗區", hint: "飛行模擬、VR" },
+        { name: "瑜創空間", hint: "設計與科技科" },
         { name: "健身室", hint: "設施參觀" },
-        { name: "表演室", hint: "部分節目演出" },
+        { name: "表演室", hint: "房間參觀" },
         { name: "Joyful Café", hint: "輔導組／學生支援" },
         { name: "學校歷史展", hint: "校史展覽" },
       ],
@@ -175,9 +175,8 @@ window.OPEN_DAY_DATA = {
         { name: "禮堂", hint: "升中簡介會" },
         { name: "地理室", hint: "地理科體驗" },
         { name: "圖書館「瑜閱」", hint: "香港文化主題" },
-        { name: "多元生態及動物保育／若魚天地", hint: "生態展示" },
+        { name: "若魚天地", hint: "魚缸及石龍子展示" },
         { name: "學生活動室", hint: "交流／升學展" },
-        { name: "家長教師會", hint: "家長支援" },
       ],
     },
     {
@@ -185,16 +184,16 @@ window.OPEN_DAY_DATA = {
       label: "二樓 2/F",
       places: [
         { name: "物理實驗室", hint: "物理科展覽與遊戲" },
-        { name: "生物科技實驗室", hint: "生物科" },
-        { name: "Room 202 資訊及通訊科技", hint: "AlphaAI 駕駛學院" },
-        { name: "創意教室（多媒體教學）", hint: "多媒體體驗" },
+        { name: "生物科技實驗室", hint: "微觀世界及爬蟲生物接觸" },
+        { name: "電腦室", hint: "AI 機械車" },
+        { name: "瑜意教室", hint: "拍攝照片" },
       ],
     },
     {
       id: "3f",
       label: "三樓 3/F",
       places: [
-        { name: "視藝室", hint: "視覺藝術科" },
+        { name: "視藝室", hint: "學生作品展" },
         { name: "縫紉室／家政室", hint: "刺繡 DIY" },
         { name: "301–303 室", hint: "升中面試預備班（需預約）" },
         { name: "306–307 室", hint: "英語試讀課程（需預約）" },
@@ -254,7 +253,7 @@ window.OPEN_DAY_DATA = {
     },
     {
       id: "ict",
-      name: "資訊及通訊科技 · AlphaAI 駕駛學院",
+      name: "資訊及通訊科技 · 電腦室",
       floor: "2/F Room 202",
       tag: "STEAM",
       summary: "訓練 AI 機械車並挑戰賽道計時",
@@ -276,6 +275,18 @@ window.OPEN_DAY_DATA = {
         "STEAM 海報與學生比賽／作品展",
       ],
       source: "drive",
+    },
+    {
+      id: "biology",
+      name: "生物科",
+      floor: "2/F 生物科技實驗室",
+      tag: "數理",
+      summary: "微觀世界及爬蟲生物接觸",
+      activities: [
+        "微觀世界體驗",
+        "爬蟲生物接觸",
+      ],
+      source: "map",
     },
     {
       id: "physics",
@@ -446,15 +457,11 @@ window.OPEN_DAY_DATA = {
       note: "地圖標示於操場攤位區；Drive 未見獨立攤位 PDF",
     },
     {
-      name: "設計與科技／創客空間",
+      name: "瑜創空間（設計與科技科）",
       note: "地圖標示於地下；Drive 未見獨立攤位 PDF",
     },
     {
-      name: "生物科／生物科技實驗室",
-      note: "地圖標示於 2/F；Drive 未見獨立攤位 PDF",
-    },
-    {
-      name: "多媒體教學／創意教室",
+      name: "瑜意教室（拍攝照片）",
       note: "地圖標示於 2/F；Drive 未見獨立攤位 PDF",
     },
     {
@@ -462,11 +469,7 @@ window.OPEN_DAY_DATA = {
       note: "地圖標示於地下",
     },
     {
-      name: "多元生態及動物保育／若魚天地",
-      note: "地圖標示於 1/F",
-    },
-    {
-      name: "家長教師會",
+      name: "若魚天地（魚缸及石龍子展示）",
       note: "地圖標示於 1/F",
     },
   ],

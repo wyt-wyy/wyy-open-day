@@ -55,7 +55,9 @@
               .map(
                 (s) => `
               <div class="dse-stat">
-                <strong>${s.value}</strong>
+                <strong>${s.value}${
+                  s.suffix ? `<span class="dse-stat__unit">${s.suffix}</span>` : ""
+                }</strong>
                 <span>${s.label}</span>
               </div>`
               )
