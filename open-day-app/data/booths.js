@@ -51,15 +51,15 @@ window.OPEN_DAY_DATA = {
       ],
     },
     dse: {
-      title: "DSE 成績",
+      title: "近年DSE 成績",
       stats: [
         { value: "97%", label: "近年文憑試合格率高達" },
         { value: "近 90%", label: "考獲大學及大專院校入學成績要求" },
-        { value: "近 60%", label: "獲聯招錄取入讀大學" },
-        { value: "17 科", label: "第 2 級或以上百分比率高於全港" },
-        { value: "10 科", label: "第 3 級或以上百分比率高於全港" },
+        { value: "60%", label: "當中獲聯招錄取入讀大學" },
+        { value: "17科組", label: "第 2 級或以上百分比率高於全港" },
+        { value: "10 科組", label: "第 3 級或以上百分比率高於全港" },
       ],
-      note: "以上為學校簡介冊所述近年表現摘要；實際數字以校方最新公布為準。",
+      note: "",
       pathwaysTitle: "優秀畢業生升學例子（節錄）",
       pathways: [
         { school: "清華大學", programme: "國際關係學系" },
@@ -119,9 +119,9 @@ window.OPEN_DAY_DATA = {
     {
       id: "interview",
       title: "升中面試預備班",
-      badge: "需預約",
+      badge: "已滿",
       location: "3/F 301、302、303 室",
-      note: "請預先網上報名，額滿即止",
+      note: "名額已滿，暫停報名",
       slots: [
         { label: "第一場", time: "09:00 – 10:10" },
         { label: "第二場", time: "11:30 – 12:40" },
@@ -131,9 +131,9 @@ window.OPEN_DAY_DATA = {
     {
       id: "english",
       title: "英語試讀課程",
-      badge: "需預約",
+      badge: "已滿",
       location: "3/F 306、307 室",
-      note: "請預先網上報名，額滿即止",
+      note: "名額已滿，暫停報名",
       slots: [
         { label: "第一場", time: "09:00 – 10:10" },
         { label: "第二場", time: "11:30 – 12:40" },

@@ -533,6 +533,16 @@ a {
   border: 1px solid rgba(176, 28, 46, 0.15);
 }
 
+.badge--full {
+  background: var(--pink-soft);
+  color: var(--red-deep);
+  border-color: rgba(196, 18, 46, 0.28);
+}
+
+.session-card--full {
+  opacity: 0.92;
+}
+
 .session-card__loc {
   margin: 0 0 0.85rem;
   color: var(--ink-soft);

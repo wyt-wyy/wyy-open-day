@@ -61,7 +61,7 @@
               )
               .join("")}
           </div>
-          <p class="school-feature__note">${dse.note}</p>
+          ${dse.note ? `<p class="school-feature__note">${dse.note}</p>` : ""}
           <h4>${dse.pathwaysTitle}</h4>
           <ul class="pathway-list">
             ${dse.pathways
@@ -92,10 +92,14 @@
     sessionGrid.innerHTML = data.sessions
       .map(
         (session, index) => `
-      <article class="session-card" style="animation-delay:${index * 80}ms">
+      <article class="session-card${session.badge === "已滿" ? " session-card--full" : ""}" style="animation-delay:${index * 80}ms">
         <div class="session-card__top">
           <h3>${session.title}</h3>
-          ${session.badge ? `<span class="badge">${session.badge}</span>` : ""}
+          ${
+            session.badge
+              ? `<span class="badge${session.badge === "已滿" ? " badge--full" : ""}">${session.badge}</span>`
+              : ""
+          }
         </div>
         <p class="session-card__loc">${session.location}${session.note ? ` · ${session.note}` : ""}</p>
         <ul class="slot-list">
