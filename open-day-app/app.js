@@ -186,6 +186,32 @@
 
   renderBooths();
 
+  const rainPlan = data.rainPlan;
+  if (rainPlan) {
+    const rainTitle = document.getElementById("rain-title");
+    const rainLede = document.getElementById("rain-lede");
+    const rainMovesTitle = document.getElementById("rain-moves-title");
+    const rainMoves = document.getElementById("rain-moves");
+    const rainNote = document.getElementById("rain-note");
+
+    if (rainTitle && rainPlan.title) rainTitle.textContent = rainPlan.title;
+    if (rainLede) rainLede.textContent = rainPlan.subtitle || "";
+    if (rainMovesTitle && rainPlan.heading) rainMovesTitle.textContent = rainPlan.heading;
+    if (rainNote) rainNote.textContent = rainPlan.note || "";
+    if (rainMoves && Array.isArray(rainPlan.moves)) {
+      rainMoves.innerHTML = rainPlan.moves
+        .map(
+          (move, index) => `
+        <li style="animation-delay:${index * 60}ms">
+          <span class="rain-moves__from">${move.from}</span>
+          <span class="rain-moves__arrow" aria-hidden="true">→</span>
+          <span class="rain-moves__to">${move.to}</span>
+        </li>`
+        )
+        .join("");
+    }
+  }
+
   const floorTabs = document.getElementById("floor-tabs");
   const floorPanel = document.getElementById("floor-panel");
   let activeFloor = data.floors[0]?.id;
