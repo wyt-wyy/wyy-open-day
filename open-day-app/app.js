@@ -253,4 +253,31 @@
       revealEls.forEach((el) => el.classList.add("is-inview"));
     }
   }
+
+  const homeFab = document.getElementById("home-fab");
+  const hero = document.querySelector(".hero");
+  if (homeFab) {
+    homeFab.hidden = false;
+
+    const updateHomeFab = () => {
+      const threshold = hero ? hero.offsetTop + hero.offsetHeight * 0.45 : 280;
+      homeFab.classList.toggle("is-visible", window.scrollY > threshold);
+    };
+
+    homeFab.addEventListener("click", (event) => {
+      event.preventDefault();
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+      if (history.replaceState) {
+        history.replaceState(null, "", "#top");
+      } else {
+        location.hash = "top";
+      }
+      document.getElementById("top")?.focus({ preventScroll: true });
+    });
+
+    updateHomeFab();
+    window.addEventListener("scroll", updateHomeFab, { passive: true });
+    window.addEventListener("resize", updateHomeFab);
+  }
 })();

@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div id="top" tabindex="-1"></div>
     <div class="page-bg" aria-hidden="true">
       <span class="page-bg__wash"></span>
       <span class="page-bg__mesh"></span>
@@ -37,7 +38,7 @@
 
     <a class="skip" href="#main">跳至主要內容</a>
 
-    <header class="topbar" id="top">
+    <header class="topbar">
       <div class="topbar__inner">
         <a class="brand-mini" href="#top" aria-label="回到頁首">
           <img src="assets/logo-banner.png" alt="東華三院伍若瑜夫人紀念中學" />
@@ -217,6 +218,16 @@
       <p>東華三院伍若瑜夫人紀念中學 · 升中資訊日訪客指南</p>
       <p class="footer__fine">本頁供參觀當日參考；場地調動以校方現場安排為準。</p>
     </footer>
+
+    <a class="home-fab" href="#top" id="home-fab" aria-label="回首頁" hidden>
+      <svg class="home-fab__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+        <path
+          fill="currentColor"
+          d="M12 3.4 3.8 10.2c-.3.3-.2.8.2.8H7v7.5c0 .3.2.5.5.5h3.2v-4.4h2.6v4.4h3.2c.3 0 .5-.2.5-.5V11h3c.4 0 .5-.5.2-.8L12 3.4Z"
+        />
+      </svg>
+      <span class="home-fab__label">回首頁</span>
+    </a>
 
     <script src="data/booths.js"></script>
     <script src="app.js"></script>
