@@ -416,7 +416,7 @@ window.OPEN_DAY_DATA = {
     {
       id: "exchange",
       name: "升學及交流",
-      floor: "1/F 學生活動室（SAC）",
+      floor: "1樓學生活動室",
       tag: "升學",
       summary: "姊妹學校交流、性格分析與科目職業配對",
       activities: [
@@ -480,7 +480,7 @@ window.OPEN_DAY_DATA = {
     heading: "攤位調動",
     moves: [
       { from: "中史、公社", to: "G01 室" },
-      { from: "學生會", to: "SAC" },
+      { from: "學生會", to: "1樓學生活動室" },
       { from: "數學、中文", to: "206 室" },
       { from: "英文", to: "英文閣" },
       { from: "世史、生命教育", to: "207 室" },
